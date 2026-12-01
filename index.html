@@ -65,8 +65,10 @@ nav a:hover{color:var(--gold-d)}
 .ceo{background:var(--deep);color:#fff}
 .ceo .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:start}
 .ceo h2{color:#fff;font-size:clamp(28px,3.8vw,44px)}
+.face figure{margin-top:32px;max-width:400px}.face img{display:block;width:100%;height:auto}
 .letter p{color:#cfd7dd;font-size:17px;line-height:1.85;margin-bottom:20px}
 .letter .punch{color:var(--gold);font-size:22px;font-weight:700;line-height:1.55}
+.letter h3{color:#fff;font-size:20px;line-height:1.45;margin-top:36px}.letter h3+p{margin-top:10px}.face{position:sticky;top:96px}@media(max-width:860px){.face{position:static}}
 .letter .sign{color:#fff;margin-top:32px}.letter .sign strong{font-size:22px;margin-left:6px}
 .letter .fine{font-size:14px;color:#93a0aa;margin:16px 0 0}
 figure{margin:0}
@@ -132,7 +134,7 @@ footer{background:#0e1317;color:#93a0aa;padding:28px 0;font-size:14px}
  </div>
  <figure>
   <video class="video" id="main-video" src="miracle-main.mp4" poster="miracle-poster.jpg" controls muted autoplay loop playsinline preload="metadata" aria-label="미라클 실제 작업 영상"></video>
-  <figcaption>미라클 실제 작업 영상 1분 6초</figcaption>
+  <figcaption>미라클 실제 작업 영상 1분 26초</figcaption>
  </figure>
 </div></div>
 
@@ -142,7 +144,7 @@ footer{background:#0e1317;color:#93a0aa;padding:28px 0;font-size:14px}
  <div class="top3">
   <article><img src="cap-cad.jpg" alt="미라클 CAD 화면에서 볼트 구멍을 그리는 모습" loading="lazy" width="1280" height="720"><h3>평소 쓰는 CAD와 비슷합니다</h3><p>익숙한 CAD 방식으로 그리고 편집합니다.</p><button type="button" data-t="2">장면 보기</button></article>
   <article><img src="cap-nest.jpg" alt="제품 63개를 배열한 미라클 화면" loading="lazy" width="1280" height="720"><h3>빠른 제품 검증, 빠른 배열</h3><p>위로 배열, 대각으로 배열, 윈도우배열로 자재를 채웁니다.</p><button type="button" data-t="8">장면 보기</button></article>
-  <article><img src="cap-update.jpg" alt="미라클 업데이트 완료 화면" loading="lazy" width="1280" height="720"><h3>자동 업데이트</h3><p>기능이 구현되면 업데이트로 최신 기능과 데이터를 사용합니다.</p><button type="button" data-t="56">장면 보기</button></article>
+  <article><img src="cap-update.jpg" alt="미라클 업데이트 완료 화면" loading="lazy" width="1280" height="720"><h3>자동 업데이트</h3><p>기능이 구현되면 업데이트로 최신 기능과 데이터를 사용합니다.</p><button type="button" data-t="75.6">장면 보기</button></article>
  </div>
  <ul class="more">
   <li><h3>CAD 리습 기능 구현</h3><p>PMTQ 스마트인식, 선분 색상·레이어별 선택 삭제 같은 기능이 들어 있습니다.</p></li>
@@ -154,7 +156,7 @@ footer{background:#0e1317;color:#93a0aa;padding:28px 0;font-size:14px}
   <li><h3>여러 자리 동시 연결</h3><p>여러 자리를 함께 연결해 스마트공장으로 넓힐 수 있습니다.</p></li>
  </ul>
  <div class="korean"><h3>해외 로열티가 없는 국산 CAM</h3><p>외국으로 나가는 로열티가 없어 가격을 더 저렴하게 제공할 수 있습니다. 서비스 유지보수 금액도 저렴합니다. <a href="#contact">가격 문의하기</a></p></div>
- <div class="also"><h3>영상에서 더 보기</h3><div><button type="button" data-t="15.5">위로·오른쪽 배열</button><button type="button" data-t="20">방향키 이동</button><button type="button" data-t="33">STP 3D 확인과 전개</button><button type="button" data-t="45">랜택 자료 가져오기</button><button type="button" data-t="51">SigmaNEST 단품 불러오기</button><button type="button" data-t="61">견적서</button></div></div>
+ <div class="also"><h3>영상에서 더 보기</h3><div><button type="button" data-t="15.5">위로·오른쪽 배열</button><button type="button" data-t="20">방향키 이동</button><button type="button" data-t="33">가상선 치수 입력</button><button type="button" data-t="38.5">수동 잔재선</button><button type="button" data-t="45.4">절단선 그리기</button><button type="button" data-t="52.6">STP 3D 확인과 전개</button><button type="button" data-t="64.5">랜택 자료 가져오기</button><button type="button" data-t="70.6">SigmaNEST 단품 불러오기</button><button type="button" data-t="80.5">견적서</button></div></div>
  <ul class="notes"><li>랜택의 제품 도형은 DB에서 직접 읽지 않으며, DXF·DWG 도면을 함께 지정해야 합니다.</li><li>59분 전체 교육은 <a href="https://www.youtube.com/watch?v=r4ZUyTZpwZU" target="_blank" rel="noopener">유튜브 실전 교육 영상</a>에서 볼 수 있습니다.</li></ul>
 </div></section>
 <section id="speed"><div class="wrap">
@@ -177,13 +179,26 @@ footer{background:#0e1317;color:#93a0aa;padding:28px 0;font-size:14px}
  </ol> <ul class="notes"><li>2026년 10월 2일~12월 1일 GitHub에 공개한 버전 1.0.33~1.0.319를 세었습니다. 현재 버전은 12월 1일 기준입니다. 그보다 앞선 버전과 건너뛴 버전 번호는 공개 배포 횟수에 넣지 않았습니다.</li><li>초 단위 시간은 각 버전의 업데이트 글에 기록한 측정값이며, 도면과 PC에 따라 다릅니다.</li></ul>
 </div></section>
 <section id="ceo" class="ceo"><div class="wrap">
- <h2>“비용 나올까 봐<br>전화도 못 하시나요?”</h2>
+ <div class="face"><h2>울며 겨자 먹기,<br>이제 끝내야 하지<br>않겠습니까?</h2><figure><img src="ceo.jpg" width="640" height="800" alt="와이엔제이 / 레이저링크 대표 장종민" loading="lazy"><figcaption>대표 장종민 · AI로 보정한 이미지</figcaption></figure></div>
  <div class="letter">
-  <p>현장을 다녀보면 늘 같은 이야기를 듣습니다. 문제가 생겨도 추가 비용이 걱정돼 전화 한 통 편하게 못 하고, 수정을 요청해도 언제 고쳐질지 몰라 기다리기만 하신다고 합니다. 그러면서도 구매가와 유지보수, 업그레이드 비용은 꼬박꼬박 나갑니다.</p>
-  <p>기계 가격은 경쟁 덕분에 내려왔습니다. 그런데 프로그램 비용은 거꾸로 올랐습니다. ‘익숙해서’, ‘유명해서’, ‘남들이 쓰니까’ 선택한 대가를 현장이 치르고 있습니다. 저는 이제 멈춰야 한다고 생각합니다.</p>
-  <p>국산화는 말로만 외친다고 되지 않습니다. 현장에서 직접 선택하고 써주셔야 진짜 국산화가 됩니다. 비싸다고 다 좋은 것은 아닙니다. 현장에 꼭 맞게 만든 국산 프로그램이면 충분합니다.</p>
-  <p class="punch">산소, 플라즈마, 레이저. 브랜드가 달라도 프로그램 하나로 쓰십시오.</p>
-  <p>불필요한 비용과 기다림은 끝내고, 현장의 속도와 수익을 끌어올리십시오. 눈치 보지 말고 편하게 전화 주십시오.</p>
+  <p>기능을 몰라 물어보고 싶어도 전화를 못 합니다. 프로그램이 작동하지 않아도 고칠 길이 없고, 개선을 요청하면 함흥차사입니다. 소문이 아닙니다. 제가 현장에서 직접 보고 들은 모습입니다. 불만이 있어도 대안이 없으니 울며 겨자 먹기로 쓸 수밖에 없었습니다.</p>
+  <p class="punch">그래서 제가 대안을 만들어 왔습니다.</p>
+  <h3>무엇을 받으셨습니까?</h3>
+  <p>다들 국산화를 환영한다, 경쟁사가 생겨 반갑다고 하십니다. 그런데 막상 고를 때는 익숙해서, 처음 들어봐서, 남들이 쓰니까 쓰던 것을 다시 고르십니다. 그렇게 선택하고 무엇을 받으셨습니까? 해마다 오르는 비용만 받고 계시지는 않습니까?</p>
+  <p>저는 이 업계에 20년을 있었습니다. 처음 CAM을 만졌을 때나 지금이나 기능은 크게 달라지지 않았습니다. 달라진 것은 금액입니다. 여러분의 단가도 그만큼 올랐습니까? 불합리한 줄 알면서 받아들이던 고리, 이제 끊어야 합니다.</p>
+  <h3>CAD를 따로 살 필요 없는 CAM</h3>
+  <p>제품이 바뀌거나 틀리면 CAD로 돌아가 고치고, 다시 CAM으로 가져와야 했습니다. 도면 편집 기능이 있어도 교육을 받아야 했고, 받고 나서도 절반은 쓰지 않았습니다. 그래서 CAM의 도면 편집을 평소 쓰시는 CAD처럼 만들었습니다. 따로 배우지 않아도 쓸 수 있게 하고 싶었습니다.</p>
+  <h3>현장의 고수들과 함께 만들었습니다</h3>
+  <p>저는 여러 CAM을 수리할 만큼 알지만, 매일 도면을 만지는 작업자만큼 알지는 못합니다. 그래서 프로그램마다 고수분들을 찾아가 장단점을 듣고, 하나씩 미라클에 담았습니다. 버전 번호가 300을 넘었습니다. 그분들의 도움이 컸고, 지금도 함께 완성해 가고 있습니다.</p>
+  <h3>추가 비용 없이, 쓰던 자료 그대로</h3>
+  <p>세트 기능, 견적, 전개, STEP 파일 받기까지 미라클에는 추가 비용 없이 들어 있습니다. 예전에는 유지보수 비용만 내면 되던 원격 서비스가, 이제는 버전을 올려야 받을 수 있는 현실도 보았습니다. 제가 겪은 한 프로그램은 레이저 포스트 가격이 230%, 유지보수 금액이 300% 인상되었습니다.</p>
+  <p>프로그램을 바꾸는 일이 쉽지 않다는 것도 압니다. 바꾼다고 해서 하던 일이 끊겨서는 안 됩니다. 그래서 쓰시던 데이터를 읽어 오는 기능부터 만들었습니다.</p>
+  <h3>안 된다는 말부터 하지 않겠습니다</h3>
+  <p>서비스팀에 있을 때 저도 “안 됩니다. 그냥 이렇게 쓰세요”라고 말해야 했습니다. 본사에 건의해도 고쳐지기까지 한참이 걸렸습니다. 이제는 다릅니다. 테슬라처럼 자동으로 업데이트됩니다. 좋은 기능이 있다면 언제든 추천해 주십시오.</p>
+  <h3>마라톤처럼 가겠습니다</h3>
+  <p>금방 바뀌지 않는다는 것을 압니다. 익숙하지 않아서, 알려지지 않아서 망설이시는 마음도 압니다. 그래서 마라톤을 뛰는 마음으로 천천히, 하나씩 바꿔 가겠습니다. 시간은 제 편이고, 도와주시는 분들이 많습니다.</p>
+  <p>CAM 프로그램의 국산화라는 꿈을 이루었지만, 미라클도 아직 완벽하지 않습니다. 그래서 계속 발전시키겠습니다. 운전도 자동으로 하는 세상에, 산업기계 프로그램만 머물러 있을 수는 없습니다.</p>
+  <p class="punch">오늘도 발전했고, 내일도 발전할 것입니다.<br>제가 살아 있고, 고객의 불만이 다 없어지지 않는 한.</p>
   <p class="sign">와이엔제이 / 레이저링크 대표 <strong>장종민</strong></p>
   <a class="btn gold" href="tel:010-2237-6280">010-2237-6280 전화하기</a>
   <p class="fine">장비·컨트롤러·포스트 호환 여부는 도입 전에 확인해 드립니다.</p>
